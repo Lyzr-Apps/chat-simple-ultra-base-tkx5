@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "chat_agent": {
+      "agent_id": "6995838f1ca5cd36a5c31ac6",
+      "name": "Chat Agent",
+      "status": "created"
+    }
+  }
+}

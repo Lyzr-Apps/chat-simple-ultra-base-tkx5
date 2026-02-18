@@ -1,0 +1,17 @@
+{
+  "agent_id": "6995838f1ca5cd36a5c31ac6",
+  "agent_name": "Chat Agent",
+  "agent_type": "single",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "description": "The chat agent's response message"
+      }
+    },
+    "required": ["response"]
+  }
+}

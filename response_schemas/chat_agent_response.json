@@ -1,0 +1,14 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "6995838f1ca5cd36a5c31ac6",
+  "description": "Handles real-time conversational messaging, maintains context across messages using memory, and assists team members in channel conversations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The chat agent's response message"
+  }
+}
